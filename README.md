@@ -1,4 +1,4 @@
-# whylabs
+# WhyLabs
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,4 +64,70 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-WhyLabs — AI control center for LLM + ML observability (LangKit, whylogs)
+WhyLabs was an AI observability platform focused on data and model monitoring for both classical ML and LLM workloads. It built and maintained whylogs, an open-source data logging library that produces statistical profiles of tabular and unstructured data, and LangKit, an open-source toolkit for LLM telemetry covering relevance, toxicity, prompt injection signals, and quality metrics. WhyLabs, Inc. has announced it is discontinuing operations and has open-sourced its platform; the whylogs and LangKit projects remain available on GitHub for community use and research.
+
+**Areas:** AI Observability · ML Monitoring · LLM Monitoring · Open Source · whylogs · LangKit · Discontinued
+
+## WhyLabs on APIs.io
+
+Everything profiled for WhyLabs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/whylabs/](https://apis.io/providers/whylabs/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [whylogs](https://apis.io/apis/whylabs/whylogs/) — whylogs is an open-source data logging library that creates approximate statistical profiles of datasets, enabling drift detection, data quality monitoring,…
+- [LangKit](https://apis.io/apis/whylabs/langkit/) — LangKit is an open-source toolkit that extracts telemetry from LLM prompts and responses including relevance, sentiment, toxicity, prompt injection signals,…
+- [WhyLabs Observability Platform](https://apis.io/apis/whylabs/whylabs-observability/) — WhyLabs Observability is the historical commercial SaaS that ingested whylogs profiles and LangKit telemetry for dashboards, drift alerts, and constraint…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Whylabs Domain Security](https://apis.io/security/whylabs/whylabs-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Whylabs Plans Pricing](https://apis.io/plans/whylabs/whylabs-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Whylabs Rate Limits](https://apis.io/rate-limits/whylabs/whylabs-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Whylabs Finops](https://apis.io/finops/whylabs/whylabs-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://whylabs.ai/)
+- [Blog](https://whylabs.ai/blog/)
+- [GitHub](https://github.com/whylabs)
+
+## API Evangelist rating
+
+**Unrated** — none of the rubric's checks were satisfied by anything we could find.
+
+This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WhyLabs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/whylabs/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
