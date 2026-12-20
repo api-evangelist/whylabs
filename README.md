@@ -66,7 +66,7 @@
 
 WhyLabs was an AI observability platform focused on data and model monitoring for both classical ML and LLM workloads. It built and maintained whylogs, an open-source data logging library that produces statistical profiles of tabular and unstructured data, and LangKit, an open-source toolkit for LLM telemetry covering relevance, toxicity, prompt injection signals, and quality metrics. WhyLabs, Inc. has announced it is discontinuing operations and has open-sourced its platform; the whylogs and LangKit projects remain available on GitHub for community use and research.
 
-**Areas:** AI Observability · ML Monitoring · LLM Monitoring · Open Source · whylogs · LangKit · Discontinued
+**Areas:** AI Observability · ML Monitoring · LLM Monitoring · Open Source · whylogs · Lang Kit · Discontinued
 
 ## WhyLabs on APIs.io
 
@@ -86,25 +86,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Whylabs Domain Security](https://apis.io/security/whylabs/whylabs-domain-security/)
+- [WhyLabs Domain Security](https://apis.io/security/whylabs/whylabs-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Whylabs Plans Pricing](https://apis.io/plans/whylabs/whylabs-plans-pricing/)
+- [WhyLabs Plans Pricing](https://apis.io/plans/whylabs/whylabs-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Whylabs Rate Limits](https://apis.io/rate-limits/whylabs/whylabs-rate-limits/)
+- [WhyLabs Rate Limits](https://apis.io/rate-limits/whylabs/whylabs-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Whylabs Finops](https://apis.io/finops/whylabs/whylabs-finops/)
+- [WhyLabs Finops](https://apis.io/finops/whylabs/whylabs-finops/)
 
 ## Where to find this API
 
